@@ -14,17 +14,18 @@ Because Collaboratory is built using Openstack technology, which is open source 
 
 ***
  
-In order to login into the Dashboard interface of the "Cancer Genome Collaboratory" please open “https://console.cancercollaboratory.org” in your browser, and login using the credentials provided to you. Access to the Dashboard and API endpoints is allowed only from the IP addresses listed in the enrollment form submitted by users.
+In order to login into the Dashboard interface of the "Cancer Genome Collaboratory" please open [https://console.cancercollaboratory.org](https://console.cancercollaboratory.org) in your browser, and login using the credentials provided to you. Access to the Dashboard and API endpoints is allowed only from the IP addresses listed in the enrollment form submitted by users.
 Openstack provides end users with the ability to:
 • Define the parameters of a virtual computer (number of CPUs, amount of memory and storage) through the use of predefined "flavors" (or pre-set configurations)
 • Install their choice of operating system and layered software on virtual machines
 • Create their own virtual networks to attach instances as needed
 • Manage their own user accounts and security on these installations
+
 Virtual resources use up real computing resources and therefore are controlled via resource quotas. Each Tenant/Project is assigned a limited amount of CPU, memory, so that one or a small number of users can't use up all the physical resources shared by everyone.
  
-The operating system of the virtual machines that can be started in the cloud use SSH key-based authentication, so before starting a new instance is recommended to create a SSH key. SSH keys have two parts: a public key that is saved in the cloud controller and later injected in the new instances you'll start, and a private key that you securely store locally and use to login into the cloud instances.
+The operating system of the virtual machines that can be started in the cloud uses SSH key-based authentication, so before starting a new instance is recommended to create a SSH key. SSH keys have two parts: a public key that is saved in the cloud controller and later injected in the new instances you'll start, and a private key that you securely store locally and use to login into the cloud instances.
 In order to create a SSH key-pair, go to Compute → Access & Security → Key Pairs and click Create Key Pair, and save its private key on your workstation/laptop.
-When the instance is launched, this public key will be injected into it. You can then authenticate using the private key downloaded while creating the keypair.
+When you launch a new instance you can choose this public key to be injected into it. You can then authenticate using the private key downloaded while creating the keypair. If you want to allow other users SSH access to your instance and you don't want to share your private SSH key, then you can create new Linux users and their public SSH keys into the "/home/USER/.ssh/authorized_keys".
 
 Security groups allow restricted access to the floating (or public) IP addresses associated to instances, acting as a firewall. The default rules block all access, so users should open up access only to the protocols and ports required, and only from the source addresses they want to allow. 
 If the user doesn’t know from the beginning what type of access is needed, he/she can later create or change security groups and rules, and apply them to running instances.
