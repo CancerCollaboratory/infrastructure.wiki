@@ -40,8 +40,10 @@ Because of limited public IP addresses, most tenants will only be allocated one 
 
 In order to start a new instance, go to Project → Compute → Instances and click on Launch Instance. Answer the questions regarding instance name, flavor, instance count and select “Boot from image” as “Instance Boor Source”. On the “Access & Security” tab select the name of the SSH key-pair you want to have injected in the new instance, as well as a security group that will be applied to it. If your project only has a single network defined, you can skip the “Networking” tab as well as “Post-Creation” and “Advanced Options” and just click the “Launch” button.
 
+![Launch instance](https://github.com/CancerCollaboratory/infrastructure/blob/master/Launch.instance.png)
 The instance will be created in short time and will be allocated a private IP unreachable from the Internet. In order to access the instance, click on the drop-down list in the last column and select “Associate Floating IP” option, which will allow you to access it from the Internet.
 
+![Floating IP](https://github.com/CancerCollaboratory/infrastructure/blob/master/Floating_IP.png)
 After getting access to the instance and installing additional software, the user can then snapshot the instance which can be used as a template to get new servers up and running quickly and more consistently. Before taking a snapshot of the instance, credentials and unneeded data should be deleted in order to keep the new image secure and small, which will also improve the provisioning time of future instances based on this image.
 
 In order to download ICGC data from the Collaboratory object storage, you have to use the OICR developed client. Detailed instructions for installing and using the client are available at: [https://dcc.icgc.org/icgc-in-the-cloud/guide](https://dcc.icgc.org/icgc-in-the-cloud/guide)
