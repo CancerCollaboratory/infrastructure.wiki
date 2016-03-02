@@ -1,6 +1,6 @@
-## Welcome to the infrastructure wiki!
+# Welcome to the infrastructure wiki!
 
-# Cancer Genome Collaboratory user guide
+## Cancer Genome Collaboratory user guide
 
 Because Collaboratory is built using Openstack technology, which is open source and has publicly available documentation available at [http://docs.openstack.org/user-guide/](http://docs.openstack.org/user-guide/), this guide has only minimal instructions and it covers the following:
 
